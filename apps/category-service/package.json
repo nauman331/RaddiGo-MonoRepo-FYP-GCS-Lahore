@@ -1,10 +1,10 @@
 {
-    "name": "category-service",
-    "scripts": {
-        "dev": "bun --watch index.ts"
-    },
-    "dependencies": {
-        "@raddi/config": "workspace:*",
-        "@raddi/types": "workspace:*"
-    }
+  "name": "category-service",
+  "scripts": {
+    "dev": "node init && bun --watch index.ts"
+  },
+  "dependencies": {
+    "@raddi/config": "workspace:*",
+    "@raddi/types": "workspace:*"
+  }
 }

@@ -6,10 +6,9 @@
     "packages/*"
   ],
   "scripts": {
-    "dev:backend": "bun --filter './apps/*-service' dev",
-    "dev:admin": "cd apps/admin-panel && bun run dev",
-
-    "start": "docker compose -f docker-compose.yml up --build",
+    "dev:backend": "node init && bun --filter './apps/*-service' dev",
+    "dev:admin": "node init && cd apps/admin-panel && bun run dev",
+    "start": "node init && docker compose -f docker-compose.yml up --build",
     "docker:dev": "docker-compose up --build",
     "docker:dev:detach": "docker-compose up --build -d",
     "docker:dev:logs": "docker-compose logs -f",
@@ -25,10 +24,11 @@
   },
   "dependencies": {
     "firebase-admin": "^13.6.0",
+    "ioredis": "^5.4.1",
     "jsonwebtoken": "^9.0.0",
-    "nodemailer": "^7.0.12",
     "mysql2": "^3.9.7",
-    "ioredis": "^5.4.1"
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^7.0.12"
   },
   "devDependencies": {
     "@types/jsonwebtoken": "^9.0.10",

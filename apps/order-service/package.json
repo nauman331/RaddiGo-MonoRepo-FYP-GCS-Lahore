@@ -1,7 +1,7 @@
 {
   "name": "order-service",
   "scripts": {
-    "dev": "bun --watch index.ts"
+    "dev": "node init && bun --watch index.ts"
   },
   "dependencies": {
     "@raddi/config": "workspace:*",
