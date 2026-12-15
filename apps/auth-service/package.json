@@ -5,6 +5,6 @@
     "@raddi/types": "workspace:*"
   },
   "scripts": {
-    "dev": "node init && bun --watch index.ts"
+    "dev": "bun --watch index.ts"
   }
 }

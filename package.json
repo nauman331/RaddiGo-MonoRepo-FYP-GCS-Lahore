@@ -6,9 +6,9 @@
     "packages/*"
   ],
   "scripts": {
-    "dev:backend": "node init && bun --filter './apps/*-service' dev",
-    "dev:admin": "node init && cd apps/admin-panel && bun run dev",
-    "start": "node init && docker compose -f docker-compose.yml up --build",
+    "dev:backend": "bun --filter './apps/*-service' dev",
+    "dev:admin": "cd apps/admin-panel && bun run dev",
+    "start": "docker compose -f docker-compose.yml up --build",
     "docker:dev": "docker-compose up --build",
     "docker:dev:detach": "docker-compose up --build -d",
     "docker:dev:logs": "docker-compose logs -f",
